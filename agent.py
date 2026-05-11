@@ -4,11 +4,11 @@ HR Resume Shortlisting Agent
 AI Agent with reasoning, planning, and decision-making capabilities
 """
 
-from langchain.agents import initialize_agent, Tool, AgentType
-from langchain.llms import HuggingFaceHub
+from langchain.agents import AgentExecutor, create_react_agent
+from langchain.tools import Tool
+from langchain_community.llms import HuggingFaceHub
 from langchain.memory import ConversationBufferMemory
-from langchain.chains import LLMChain
-from langchain.prompts import PromptTemplate
+from langchain import hub
 import os
 from dotenv import load_dotenv
 import json
