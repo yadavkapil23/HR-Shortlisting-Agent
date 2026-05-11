@@ -1,0 +1,92 @@
+# Environment Variables
+.env
+.env.local
+.env.*.local
+.env.production.local
+
+# API Keys & Secrets
+*.key
+*.pem
+*.crt
+secrets/
+.aws/
+.ssh/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Virtual Environment
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+
+# Testing
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# Project-specific
+reports/
+sample_outputs/
+cache/
+*.log
+temp/
+.cache/
+
+# Node/npm (for presentation generation)
+node_modules/
+package-lock.json
+npm-debug.log
+
+# OS
+Thumbs.db
+.Thumbs.db
+
+# Generated files
+*.pdf
+*.pptx
+output/
