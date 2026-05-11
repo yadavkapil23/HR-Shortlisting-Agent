@@ -1,0 +1,133 @@
+{
+  "job_title": "Unknown",
+  "evaluation_date": "",
+  "total_candidates_evaluated": 3,
+  "shortlist": [
+    {
+      "rank": 1,
+      "candidate_id": "CAN_001",
+      "name": "Candidate CAN_001",
+      "email": "unknown@email.com",
+      "phone": "N/A",
+      "scores": [
+        {
+          "dimension": "Skills Match",
+          "weight": 0.3,
+          "score": 0,
+          "justification": "Parse failed"
+        },
+        {
+          "dimension": "Experience Relevance",
+          "weight": 0.25,
+          "score": 0,
+          "justification": "Parse failed"
+        },
+        {
+          "dimension": "Education & Certs",
+          "weight": 0.15,
+          "score": 0,
+          "justification": "Parse failed"
+        },
+        {
+          "dimension": "Project / Portfolio",
+          "weight": 0.2,
+          "score": 0,
+          "justification": "Parse failed"
+        },
+        {
+          "dimension": "Communication Quality",
+          "weight": 0.1,
+          "score": 0,
+          "justification": "Parse failed"
+        }
+      ],
+      "weighted_total": 0.0,
+      "recommendation": "REJECT",
+      "summary": "Evaluation error - manual review required"
+    },
+    {
+      "rank": 2,
+      "candidate_id": "CAN_002",
+      "name": "Candidate CAN_002",
+      "email": "unknown@email.com",
+      "phone": "N/A",
+      "scores": [
+        {
+          "dimension": "Skills Match",
+          "weight": 0.3,
+          "score": 0,
+          "justification": "Parse failed"
+        },
+        {
+          "dimension": "Experience Relevance",
+          "weight": 0.25,
+          "score": 0,
+          "justification": "Parse failed"
+        },
+        {
+          "dimension": "Education & Certs",
+          "weight": 0.15,
+          "score": 0,
+          "justification": "Parse failed"
+        },
+        {
+          "dimension": "Project / Portfolio",
+          "weight": 0.2,
+          "score": 0,
+          "justification": "Parse failed"
+        },
+        {
+          "dimension": "Communication Quality",
+          "weight": 0.1,
+          "score": 0,
+          "justification": "Parse failed"
+        }
+      ],
+      "weighted_total": 0.0,
+      "recommendation": "REJECT",
+      "summary": "Evaluation error - manual review required"
+    },
+    {
+      "rank": 3,
+      "candidate_id": "CAN_003",
+      "name": "Candidate CAN_003",
+      "email": "unknown@email.com",
+      "phone": "N/A",
+      "scores": [
+        {
+          "dimension": "Skills Match",
+          "weight": 0.3,
+          "score": 0,
+          "justification": "Parse failed"
+        },
+        {
+          "dimension": "Experience Relevance",
+          "weight": 0.25,
+          "score": 0,
+          "justification": "Parse failed"
+        },
+        {
+          "dimension": "Education & Certs",
+          "weight": 0.15,
+          "score": 0,
+          "justification": "Parse failed"
+        },
+        {
+          "dimension": "Project / Portfolio",
+          "weight": 0.2,
+          "score": 0,
+          "justification": "Parse failed"
+        },
+        {
+          "dimension": "Communication Quality",
+          "weight": 0.1,
+          "score": 0,
+          "justification": "Parse failed"
+        }
+      ],
+      "weighted_total": 0.0,
+      "recommendation": "REJECT",
+      "summary": "Evaluation error - manual review required"
+    }
+  ]
+}

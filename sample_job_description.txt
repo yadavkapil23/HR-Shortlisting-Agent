@@ -1,0 +1,79 @@
+JOB TITLE: Senior Python Developer
+
+COMPANY: TechInnovate AI
+LOCATION: San Francisco, CA (Remote)
+SALARY: $150,000 - $180,000
+
+OVERVIEW:
+We are seeking a Senior Python Developer with 5+ years of professional experience to join our AI/ML engineering team. You will lead development of production-grade AI systems, mentor junior engineers, and drive technical excellence across our organization.
+
+RESPONSIBILITIES:
+- Design and implement scalable Python applications using FastAPI and Django
+- Develop and optimize machine learning pipelines with modern frameworks
+- Integrate with Large Language Models (Claude, GPT-4) to build intelligent agents
+- Implement automated testing, CI/CD pipelines, and deployment strategies
+- Mentor junior developers and conduct code reviews
+- Collaborate with product, data science, and infrastructure teams
+- Participate in architecture design and technical planning
+
+REQUIRED SKILLS:
+1. Python 3.8+ (3+ years production experience)
+2. Web frameworks: FastAPI, Django, or similar
+3. Strong SQL and database design (PostgreSQL, MySQL preferred)
+4. Git version control and GitHub workflow
+5. Unit testing and test automation (pytest, unittest)
+6. Experience with CI/CD pipelines (GitHub Actions, GitLab CI, Jenkins)
+7. Cloud platforms (AWS, GCP, or Azure)
+8. RESTful API design and implementation
+9. Docker and containerization basics
+10. Understanding of software design patterns and SOLID principles
+
+DESIRED SKILLS:
+1. Experience with LLMs and prompt engineering
+2. Familiarity with Claude or GPT-4 APIs
+3. Experience with LangChain or LlamaIndex frameworks
+4. Kubernetes orchestration
+5. Experience building AI agents
+6. Data pipeline tools (Apache Airflow, Prefect)
+7. Monitoring and observability (Datadog, New Relic)
+8. Async programming with asyncio
+9. Open-source contributions
+10. Machine learning model deployment
+
+EDUCATION & CERTIFICATIONS:
+- Bachelor's degree in Computer Science, Software Engineering, or related field (or equivalent professional experience)
+- Preferred: AWS Certified Solutions Architect or similar cloud certification
+- Preferred: Google Cloud Professional Cloud Architect
+
+NICE TO HAVE:
+- Published open-source projects on GitHub
+- Technical blog or speaking experience
+- Previous startup experience
+- Experience scaling systems from 0 to millions of users
+- SOLID understanding of system design and architecture
+
+WHAT WE OFFER:
+- Competitive salary and comprehensive health benefits
+- Remote work flexibility with team collaboration
+- Professional development budget ($2,000/year)
+- Stock options
+- Flexible PTO policy
+- Collaborative, inclusive team culture
+- Cutting-edge technology stack
+
+KEY QUALITIES:
+- Self-motivated with strong problem-solving skills
+- Excellent communication and collaboration abilities
+- Passion for writing clean, maintainable code
+- Interest in AI/ML and emerging technologies
+- Curiosity and willingness to learn new tools and frameworks
+
+INTERVIEW PROCESS:
+1. Phone screen (30 mins)
+2. Technical assessment (take-home coding challenge)
+3. Technical interview with engineering team (1 hour)
+4. Behavioral interview with hiring manager (45 mins)
+5. Final round with CTO/Director (1 hour)
+
+APPLICATION:
+Please submit your resume, GitHub profile link, and a brief cover letter explaining your interest in this role.

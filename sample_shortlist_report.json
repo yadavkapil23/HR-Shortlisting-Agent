@@ -1,0 +1,257 @@
+{
+  "job_title": "Senior Python Developer",
+  "company": "TechInnovate AI",
+  "evaluation_date": "2026-05-11",
+  "total_candidates_evaluated": 5,
+  "total_hired": 2,
+  "total_maybe": 1,
+  "total_rejected": 2,
+  "shortlist": [
+    {
+      "rank": 1,
+      "candidate_id": "CAN_005",
+      "name": "Alex Chen",
+      "email": "alex.chen@email.com",
+      "phone": "(555) 222-1111",
+      "weighted_total": 9.2,
+      "recommendation": "HIRE",
+      "summary": "Exceptional match. 8 years building AI infrastructure, expert in prompt engineering and Claude APIs. Staff engineer experience with proven track record scaling systems. Perfect fit for senior role.",
+      "scores": [
+        {
+          "dimension": "Skills Match",
+          "weight": 0.3,
+          "score": 10,
+          "justification": "Perfect match: Python, FastAPI, Kubernetes, Docker, Claude/GPT API expertise"
+        },
+        {
+          "dimension": "Experience Relevance",
+          "weight": 0.25,
+          "score": 10,
+          "justification": "8 years building production AI systems, exactly the domain and seniority level needed"
+        },
+        {
+          "dimension": "Education & Certs",
+          "weight": 0.15,
+          "score": 10,
+          "justification": "B.S. Computer Science from top university, published patents in distributed systems"
+        },
+        {
+          "dimension": "Project / Portfolio",
+          "weight": 0.2,
+          "score": 10,
+          "justification": "Production LLM agent serving 1M+ requests/day, 10K GitHub stars on open-source framework"
+        },
+        {
+          "dimension": "Communication Quality",
+          "weight": 0.1,
+          "score": 9,
+          "justification": "Clear, structured thinking, mentored 15+ engineers successfully"
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "candidate_id": "CAN_001",
+      "name": "John Smith",
+      "email": "john.smith@email.com",
+      "phone": "(555) 123-4567",
+      "weighted_total": 8.5,
+      "recommendation": "HIRE",
+      "summary": "Strong match. 6 years Python development with recent AI/ML focus. Successfully led LLM-powered chatbot project. Good fit for team, though less seniority than top candidate.",
+      "scores": [
+        {
+          "dimension": "Skills Match",
+          "weight": 0.3,
+          "score": 10,
+          "justification": "Strong Python, FastAPI, PostgreSQL, Claude API skills. All required technologies present"
+        },
+        {
+          "dimension": "Experience Relevance",
+          "weight": 0.25,
+          "score": 9,
+          "justification": "6 years in relevant domain, recent shift to AI/LLMs aligns perfectly with role"
+        },
+        {
+          "dimension": "Education & Certs",
+          "weight": 0.15,
+          "score": 8,
+          "justification": "B.S. Computer Science, AWS Certified Solutions Architect, LangChain certification"
+        },
+        {
+          "dimension": "Project / Portfolio",
+          "weight": 0.2,
+          "score": 9,
+          "justification": "Led LLM chatbot project, open-source contribution with 2K stars, mentored 3 junior devs"
+        },
+        {
+          "dimension": "Communication Quality",
+          "weight": 0.1,
+          "score": 7,
+          "justification": "Clear communicator but less formal writing samples than top candidate"
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "candidate_id": "CAN_003",
+      "name": "Rajesh Kumar",
+      "email": "rajesh.k@email.com",
+      "phone": "(555) 555-5555",
+      "weighted_total": 6.8,
+      "recommendation": "MAYBE",
+      "summary": "Partial match. Strong ML/AI background and Python expertise, but lacks web framework experience (FastAPI/Django). Could transition to role with onboarding. Consider for backend ML role instead.",
+      "scores": [
+        {
+          "dimension": "Skills Match",
+          "weight": 0.3,
+          "score": 7,
+          "justification": "Python strong, but missing FastAPI/Django. TensorFlow expertise not directly needed"
+        },
+        {
+          "dimension": "Experience Relevance",
+          "weight": 0.25,
+          "score": 5,
+          "justification": "3 years data science in FinTech, adjacent but not exact domain match"
+        },
+        {
+          "dimension": "Education & Certs",
+          "weight": 0.15,
+          "score": 9,
+          "justification": "M.S. Statistics from top university, strong theoretical foundation"
+        },
+        {
+          "dimension": "Project / Portfolio",
+          "weight": 0.2,
+          "score": 5,
+          "justification": "Credit risk model and churn analysis, but not web applications or API development"
+        },
+        {
+          "dimension": "Communication Quality",
+          "weight": 0.1,
+          "score": 8,
+          "justification": "Well-structured resume, clear project descriptions"
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "candidate_id": "CAN_002",
+      "name": "Sarah Johnson",
+      "email": "sarah.j@email.com",
+      "phone": "(555) 987-6543",
+      "weighted_total": 5.9,
+      "recommendation": "REJECT",
+      "summary": "Below bar for senior role. 3 years Python experience is below 5-year minimum. Recent interest in AI but lacks depth. Consider for junior/mid-level Python role.",
+      "scores": [
+        {
+          "dimension": "Skills Match",
+          "weight": 0.3,
+          "score": 5,
+          "justification": "Basic Python, Django only. No FastAPI, no API design experience"
+        },
+        {
+          "dimension": "Experience Relevance",
+          "weight": 0.25,
+          "score": 3,
+          "justification": "Only 3 years Python (vs 5+ required), mostly frontend/web development"
+        },
+        {
+          "dimension": "Education & Certs",
+          "weight": 0.15,
+          "score": 5,
+          "justification": "Web Development bootcamp, no CS degree or advanced credentials"
+        },
+        {
+          "dimension": "Project / Portfolio",
+          "weight": 0.2,
+          "score": 4,
+          "justification": "Simple chatbot project, no enterprise-scale or complex systems experience"
+        },
+        {
+          "dimension": "Communication Quality",
+          "weight": 0.1,
+          "score": 6,
+          "justification": "Adequate clarity but less formal/polished than senior candidates"
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "candidate_id": "CAN_004",
+      "name": "Emma Wilson",
+      "email": "emma.w@email.com",
+      "phone": "(555) 444-3333",
+      "weighted_total": 3.2,
+      "recommendation": "REJECT",
+      "summary": "Does not meet qualifications for senior role. Junior bootcamp graduate with minimal professional experience. Recommend revisiting when candidate reaches 3-5 years experience.",
+      "scores": [
+        {
+          "dimension": "Skills Match",
+          "weight": 0.3,
+          "score": 2,
+          "justification": "Basic Flask, no FastAPI, no enterprise frameworks"
+        },
+        {
+          "dimension": "Experience Relevance",
+          "weight": 0.25,
+          "score": 0,
+          "justification": "Only internship experience, far below 5-year minimum"
+        },
+        {
+          "dimension": "Education & Certs",
+          "weight": 0.15,
+          "score": 2,
+          "justification": "Bootcamp diploma, no formal CS education or certifications"
+        },
+        {
+          "dimension": "Project / Portfolio",
+          "weight": 0.2,
+          "score": 3,
+          "justification": "Todo app and personal website, no production or complex systems experience"
+        },
+        {
+          "dimension": "Communication Quality",
+          "weight": 0.1,
+          "score": 5,
+          "justification": "Basic clarity, but junior-level resume"
+        }
+      ]
+    }
+  ],
+  "summary_stats": {
+    "avg_score_hired": 8.85,
+    "avg_score_maybe": 6.8,
+    "avg_score_rejected": 4.55,
+    "top_skill_match_candidate": "Alex Chen (9.5/10)",
+    "top_experience_candidate": "Alex Chen (10/10)",
+    "recommendations_distribution": {
+      "HIRE": 2,
+      "MAYBE": 1,
+      "REJECT": 2
+    }
+  },
+  "notes": [
+    "Both HIRE candidates are strong fits and should move to interview stage immediately",
+    "MAYBE candidate (Rajesh) could be considered for ML engineering role instead of web services",
+    "REJECT candidates below threshold; recommend revisiting Sarah Johnson in 1-2 years",
+    "HR should prioritize interviews with top 2 candidates: Alex Chen and John Smith"
+  ],
+  "audit_trail": [
+    {
+      "timestamp": "2026-05-11T10:30:00Z",
+      "action": "Initial evaluation complete",
+      "user": "AI Agent",
+      "details": "Evaluated 5 candidates using 5-dimension rubric"
+    },
+    {
+      "timestamp": "2026-05-11T10:45:00Z",
+      "action": "Score override",
+      "user": "HR Manager",
+      "candidate": "CAN_001",
+      "dimension": "Experience Relevance",
+      "old_score": 8,
+      "new_score": 9,
+      "reason": "Candidate demonstrated strong relevant experience in technical interview"
+    }
+  ]
+}
