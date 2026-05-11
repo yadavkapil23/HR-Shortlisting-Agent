@@ -93,15 +93,16 @@ class HRAgent:
             ),
         ]
 
-        # Initialize memory
-        self.memory = ConversationBufferMemory(memory_key="chat_history", return_messages=True)
+        # Initialize agent with ReAct prompt
+        prompt = hub.pull("hwchase17/react")
 
-        # Initialize agent
-        self.agent = initialize_agent(
-            self.tools,
-            self.llm,
-            agent=AgentType.CONVERSATIONAL_REACT_DESCRIPTION,
-            memory=self.memory,
+        # Create agent
+        agent = create_react_agent(self.llm, self.tools, prompt)
+
+        # Create agent executor
+        self.agent_executor = AgentExecutor(
+            agent=agent,
+            tools=self.tools,
             verbose=True,
             max_iterations=5,
             handle_parsing_errors=True
@@ -139,11 +140,12 @@ Be thorough but concise. Consider all factors before making your decision.
 """
 
         try:
-            result = self.agent.run(prompt)
+            result = self.agent_executor.invoke({"input": prompt})
+            output = result.get("output", "No evaluation generated")
 
             return {
                 "candidate_name": candidate_name,
-                "evaluation": result,
+                "evaluation": output,
                 "timestamp": datetime.now().isoformat(),
                 "status": "completed"
             }
