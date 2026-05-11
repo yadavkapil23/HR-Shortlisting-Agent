@@ -127,7 +127,7 @@ def format_instructions() -> str:
 def create_interface():
     """Create and return Gradio interface"""
 
-    with gr.Blocks(title="HR Resume Agent", theme=gr.themes.Soft()) as demo:
+    with gr.Blocks(title="HR Resume Agent") as demo:
         gr.Markdown("# 🤖 HR Resume Shortlisting Agent")
         gr.Markdown("AI-powered candidate evaluation with intelligent reasoning")
 
@@ -156,8 +156,7 @@ def create_interface():
                 results_output = gr.Textbox(
                     label="Evaluation Results",
                     lines=15,
-                    interactive=False,
-                    show_copy_button=True
+                    interactive=False
                 )
 
                 eval_button.click(
