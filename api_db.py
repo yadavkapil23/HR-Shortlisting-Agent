@@ -1,9 +1,3 @@
-#!/usr/bin/env python3
-"""
-HR Resume Shortlisting Agent - REST API with PostgreSQL Database
-Production-ready Flask API for frontend integration with persistent storage
-"""
-
 from flask import Flask, request, jsonify
 from flask_cors import CORS
 from werkzeug.utils import secure_filename
@@ -15,10 +9,6 @@ from pathlib import Path
 
 from hr_agent import HRShortlistingAgent
 from models import init_db, get_session, Job, Evaluation, ScoreOverride
-
-# ============================================================================
-# FLASK APP SETUP
-# ============================================================================
 
 app = Flask(__name__)
 CORS(app)
