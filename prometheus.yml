@@ -1,0 +1,41 @@
+global:
+  scrape_interval: 15s
+  evaluation_interval: 15s
+  external_labels:
+    monitor: 'hr_resume_agent'
+
+# Alertmanager configuration
+alerting:
+  alertmanagers:
+    - static_configs:
+        - targets: []
+
+# Load rules once and periodically evaluate them
+rule_files:
+  # - "alert.rules.yml"
+
+# Scrape configurations
+scrape_configs:
+  # Prometheus itself
+  - job_name: 'prometheus'
+    static_configs:
+      - targets: ['localhost:9090']
+
+  # HR Agent Metrics (your Python agent running on port 8000)
+  - job_name: 'hr_agent'
+    scrape_interval: 5s
+    scrape_timeout: 5s
+    static_configs:
+      - targets: ['localhost:8000']
+        labels:
+          instance: 'agent_primary'
+    metric_relabel_configs:
+      # Keep only agent metrics
+      - source_labels: [__name__]
+        regex: 'agent_.*'
+        action: keep
+
+  # Optional: Node Exporter for system metrics (if running locally)
+  # - job_name: 'node_exporter'
+  #   static_configs:
+  #     - targets: ['localhost:9100']
